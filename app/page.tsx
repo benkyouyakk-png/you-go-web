@@ -1,5 +1,5 @@
+import Link from "next/link";
 import HeroBackground from "@/components/HeroBackground";
-
 
 export default function Home() {
   return (
@@ -13,17 +13,16 @@ export default function Home() {
               ユーゴー
             </span>
           </div>
-          <a
-            href="#contact"
+          <Link
+            href="/contact"
             className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
           >
             無料相談・お問い合わせ
-          </a>
+          </Link>
         </div>
       </header>
 
-      {/* ファーストビュー */}
-            {/* ファーストビュー（3枚ズームアウト切り替え背景付き） */}
+      {/* ファーストビュー（3枚ズームアウト切り替え背景付き） */}
       <section className="relative overflow-hidden py-24 text-center">
         <HeroBackground />
 
@@ -36,16 +35,16 @@ export default function Home() {
             <br className="hidden sm:inline" />
             集客と予約につながるホームページ
           </h1>
-          <p className="mx-auto mb-8 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
+          <p className="mx-auto mb-8 max-w-2xl text-base font-medium leading-relaxed text-slate-900 sm:text-lg">
             千葉県松戸市で寝具店「べんきょう屋」を経営しながら、自店の集客・予約サイトを構築した経験をもとに、地域のお店に寄り添ったわかりやすいホームページを制作します。
           </p>
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
-            <a
-              href="#contact"
+            <Link
+              href="/contact"
               className="rounded-lg bg-blue-600 px-8 py-4 text-base font-bold text-white shadow-sm hover:bg-blue-700"
             >
               まずは無料で相談する
-            </a>
+            </Link>
             <a
               href="#works"
               className="rounded-lg border border-slate-300 bg-white px-8 py-4 text-base font-bold text-slate-700 hover:bg-slate-100"
@@ -56,8 +55,7 @@ export default function Home() {
         </div>
       </section>
 
-
-      {/* 制作実績（仮枠） */}
+      {/* 制作実績 */}
       <section id="works" className="border-t bg-white py-16">
         <div className="mx-auto max-w-5xl px-6">
           <h2 className="mb-8 text-center text-2xl font-bold text-slate-900">
@@ -90,44 +88,23 @@ export default function Home() {
         </div>
       </section>
 
-      {/* お問い合わせ（仮枠） */}
-           {/* ファーストビュー（背景画像＋半透明の白オーバーレイ） */}
-      <section
-        className="relative bg-cover bg-center py-24 text-center"
-        style={{ backgroundImage: "url('/hero-bg.jpg')" }}
-      >
-        {/* 文字を読みやすくするための白い半透明フィルター */}
-        <div className="absolute inset-0 bg-white/85" />
-
-        <div className="relative z-10 mx-auto max-w-5xl px-6">
-          <p className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-1 text-sm font-semibold text-blue-800">
-            地域のお店・個人事業主さま向けホームページ制作
+      {/* お問い合わせ専用ページへの案内 */}
+      <section className="border-t bg-slate-50 py-16">
+        <div className="mx-auto max-w-2xl px-6 text-center">
+          <h2 className="mb-3 text-2xl font-bold text-slate-900">
+            無料相談・お問い合わせ
+          </h2>
+          <p className="mb-8 text-sm text-slate-600">
+            「まずは話だけ聞いてみたい」「今のホームページを見直したい」など、お気軽にご連絡ください。
           </p>
-          <h1 className="mb-6 text-3xl font-bold leading-tight text-slate-900 sm:text-5xl">
-            自らお店を経営する店主が作る、
-            <br className="hidden sm:inline" />
-            集客と予約につながるホームページ
-          </h1>
-          <p className="mx-auto mb-8 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
-            千葉県松戸市で寝具店「べんきょう屋」を経営しながら、自店の集客・予約サイトを構築した経験をもとに、地域のお店に寄り添ったわかりやすいホームページを制作します。
-          </p>
-          <div className="flex flex-col justify-center gap-4 sm:flex-row">
-            <a
-              href="#contact"
-              className="rounded-lg bg-blue-600 px-8 py-4 text-base font-bold text-white shadow-sm hover:bg-blue-700"
-            >
-              まずは無料で相談する
-            </a>
-            <a
-              href="#works"
-              className="rounded-lg border border-slate-300 bg-white px-8 py-4 text-base font-bold text-slate-700 hover:bg-slate-100"
-            >
-              制作実績・サンプルを見る
-            </a>
-          </div>
+          <Link
+            href="/contact"
+            className="inline-block rounded-lg bg-blue-600 px-8 py-4 text-base font-bold text-white shadow-sm hover:bg-blue-700"
+          >
+            お問い合わせフォームへ進む →
+          </Link>
         </div>
       </section>
-
 
       {/* フッター */}
       <footer className="border-t bg-white py-8 text-center text-sm text-slate-500">

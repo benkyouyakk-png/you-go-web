@@ -1,0 +1,129 @@
+import Link from "next/link";
+import ContactForm from "@/components/ContactForm";
+
+export const metadata = {
+  title: "無料相談・お問い合わせ・アクセス｜You-Go Web制作（ユーゴー）",
+  description:
+    "You-Go Web制作への無料相談・お見積りはこちら。千葉県松戸市六高台（寝具店べんきょう屋内）を拠点に地域のお店のホームページ制作をサポートしています。",
+};
+
+export default function ContactPage() {
+  return (
+    <main className="min-h-screen bg-slate-50 text-slate-800">
+      {/* ヘッダー */}
+      <header className="border-b bg-white">
+        <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+          <Link
+            href="/"
+            className="text-xl font-bold tracking-tight text-slate-900 hover:opacity-80"
+          >
+            You-Go Web制作
+            <span className="ml-2 text-xs font-normal text-slate-500">
+              ユーゴー
+            </span>
+          </Link>
+          <Link
+            href="/"
+            className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
+          >
+            ← トップページへ戻る
+          </Link>
+        </div>
+      </header>
+
+      {/* ページ見出し */}
+      <section className="border-b bg-white py-12 text-center">
+        <div className="mx-auto max-w-3xl px-6">
+          <p className="mb-2 text-sm font-semibold text-blue-600">
+            CONTACT & ACCESS
+          </p>
+          <h1 className="text-3xl font-bold text-slate-900">
+            無料相談・お問い合わせ・アクセス
+          </h1>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+            「まずは話だけ聞いてみたい」「料金の目安を知りたい」「予約機能をつけたい」など、
+            <br className="hidden sm:inline" />
+            どんなことでもお気軽にご相談ください。
+          </p>
+        </div>
+      </section>
+
+      {/* お問い合わせフォーム */}
+      <section className="py-12">
+        <div className="mx-auto max-w-2xl px-6">
+          <h2 className="mb-6 text-center text-xl font-bold text-slate-900">
+            メールでのご相談・お見積り依頼
+          </h2>
+          <ContactForm />
+        </div>
+      </section>
+
+      {/* 拠点・アクセス案内 */}
+      <section className="border-t bg-white py-16">
+        <div className="mx-auto max-w-4xl px-6">
+          <h2 className="mb-8 text-center text-2xl font-bold text-slate-900">
+            拠点・アクセス案内
+          </h2>
+
+          <div className="grid gap-8 md:grid-cols-2">
+            {/* 情報テーブル */}
+            <div className="rounded-xl border bg-slate-50 p-6">
+              <dl className="space-y-4 text-sm">
+                <div>
+                  <dt className="font-bold text-slate-900">屋号・事業名</dt>
+                  <dd className="mt-1 text-slate-700">
+                    You-Go Web制作（ユーゴー）
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-bold text-slate-900">所在地</dt>
+                  <dd className="mt-1 text-slate-700">
+                    〒270-2203
+                    <br />
+                    千葉県松戸市六高台4-134-3（寝具店 べんきょう屋内）
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-bold text-slate-900">営業時間・定休日</dt>
+                  <dd className="mt-1 text-slate-700">
+                    10:00〜18:00（定休日：火曜日）
+                    <br />
+                    <span className="text-xs text-slate-500">
+                      ※メールフォームからは24時間受け付けております。
+                    </span>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-bold text-slate-900">対応エリア</dt>
+                  <dd className="mt-1 text-slate-700">
+                    千葉県松戸市・柏市・流山市・市川市・鎌ケ谷市など近隣エリア
+                    <br />
+                    <span className="text-xs text-slate-500">
+                      ※対面でのお打ち合わせ（店舗でのご相談・出張）のほか、オンライン相談は全国対応可能です。
+                    </span>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            {/* Googleマップ埋め込み */}
+            <div className="overflow-hidden rounded-xl border bg-slate-100 min-h-[280px]">
+              <iframe
+                title="You-Go Web制作（千葉県松戸市六高台4-134-3）の地図"
+                src="https://google.com"
+                className="h-full min-h-[280px] w-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* フッター */}
+      <footer className="border-t bg-slate-50 py-8 text-center text-sm text-slate-500">
+        © {new Date().getFullYear()} You-Go Web制作（ユーゴー）
+      </footer>
+    </main>
+  );
+}
