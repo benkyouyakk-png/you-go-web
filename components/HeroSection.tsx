@@ -1,9 +1,11 @@
 import HeroGradientBackground from "@/components/HeroGradientBackground";
+import FlyingCrane from "@/components/FlyingCrane";
 
 export default function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-slate-900 py-24 text-center text-white sm:py-32">
       <HeroGradientBackground />
+      <FlyingCrane />
 
       <div className="relative z-10 mx-auto max-w-4xl px-6">
         <p className="mb-5 inline-block rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-slate-100 backdrop-blur-sm sm:text-sm">
