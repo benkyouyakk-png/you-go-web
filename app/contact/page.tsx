@@ -9,13 +9,13 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
+    <main className="min-h-screen overflow-x-hidden bg-slate-50 text-slate-800">
       {/* ヘッダー */}
       <header className="border-b bg-white">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-4 sm:px-6">
           <Link
             href="/"
-            className="text-xl font-bold tracking-tight text-slate-900 hover:opacity-80"
+            className="text-lg font-bold tracking-tight text-slate-900 hover:opacity-80 sm:text-xl"
           >
             You-Go Web制作
             <span className="ml-2 text-xs font-normal text-slate-500">
@@ -24,20 +24,20 @@ export default function ContactPage() {
           </Link>
           <Link
             href="/"
-            className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
+            className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-100 sm:px-4 sm:py-2 sm:text-sm"
           >
-            ← トップページへ戻る
+            ← トップへ戻る
           </Link>
         </div>
       </header>
 
       {/* ページ見出し */}
-      <section className="border-b bg-white py-12 text-center">
-        <div className="mx-auto max-w-3xl px-6">
-          <p className="mb-2 text-sm font-semibold text-blue-600">
+      <section className="border-b bg-white py-10 text-center sm:py-12">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6">
+          <p className="mb-2 text-xs font-semibold text-blue-600 sm:text-sm">
             CONTACT & ACCESS
           </p>
-          <h1 className="text-3xl font-bold text-slate-900">
+          <h1 className="text-2xl font-bold leading-snug text-slate-900 sm:text-3xl">
             無料相談・お問い合わせ・アクセス
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
@@ -49,9 +49,9 @@ export default function ContactPage() {
       </section>
 
       {/* お問い合わせフォーム */}
-      <section className="py-12">
-        <div className="mx-auto max-w-2xl px-6">
-          <h2 className="mb-6 text-center text-xl font-bold text-slate-900">
+      <section className="py-10 sm:py-12">
+        <div className="mx-auto max-w-2xl px-4 sm:px-6">
+          <h2 className="mb-6 text-center text-lg font-bold text-slate-900 sm:text-xl">
             メールでのご相談・お見積り依頼
           </h2>
           <ContactForm />
@@ -59,15 +59,15 @@ export default function ContactPage() {
       </section>
 
       {/* 拠点・アクセス案内 */}
-      <section className="border-t bg-white py-16">
-        <div className="mx-auto max-w-4xl px-6">
-          <h2 className="mb-8 text-center text-2xl font-bold text-slate-900">
+      <section className="border-t bg-white py-12 sm:py-16">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6">
+          <h2 className="mb-8 text-center text-xl font-bold text-slate-900 sm:text-2xl">
             拠点・アクセス案内
           </h2>
 
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2 md:gap-8">
             {/* 情報テーブル */}
-            <div className="rounded-xl border bg-slate-50 p-6">
+            <div className="rounded-xl border bg-slate-50 p-5 sm:p-6">
               <dl className="space-y-4 text-sm">
                 <div>
                   <dt className="font-bold text-slate-900">屋号・事業名</dt>
@@ -107,11 +107,11 @@ export default function ContactPage() {
             </div>
 
             {/* Googleマップ埋め込み */}
-            <div className="overflow-hidden rounded-xl border bg-slate-100 min-h-[280px]">
+            <div className="min-h-[280px] max-w-full overflow-hidden rounded-xl border bg-slate-100">
               <iframe
                 title="You-Go Web制作（千葉県松戸市六高台4-134-3）の地図"
                 src="https://google.com"
-                className="h-full min-h-[280px] w-full border-0"
+                className="h-full min-h-[280px] w-full max-w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />

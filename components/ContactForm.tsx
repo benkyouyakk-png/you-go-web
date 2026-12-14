@@ -46,7 +46,7 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-8 text-center">
+      <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-6 text-center sm:p-8">
         <h3 className="text-xl font-bold text-emerald-900">
           お問い合わせを受け付けました
         </h3>
@@ -69,7 +69,7 @@ export default function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-5 rounded-xl border bg-white p-6 text-left shadow-sm sm:p-8"
+      className="space-y-5 rounded-xl border bg-white p-4 text-left shadow-sm sm:p-8"
     >
       {status === "error" && (
         <div className="rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-700">
@@ -87,7 +87,7 @@ export default function ContactForm() {
           value={name}
           onChange={(e) => setName(e.target.value)}
           placeholder="例：山田 太郎"
-          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
+          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-base focus:border-blue-500 focus:outline-none"
         />
       </div>
 
@@ -100,7 +100,7 @@ export default function ContactForm() {
           value={shopName}
           onChange={(e) => setShopName(e.target.value)}
           placeholder="例：美容室〇〇 / 〇〇食堂"
-          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
+          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-base focus:border-blue-500 focus:outline-none"
         />
       </div>
 
@@ -114,7 +114,7 @@ export default function ContactForm() {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="例：info@example.com"
-          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
+          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-base focus:border-blue-500 focus:outline-none"
         />
       </div>
 
@@ -127,7 +127,7 @@ export default function ContactForm() {
           value={phone}
           onChange={(e) => setPhone(e.target.value)}
           placeholder="例：090-1234-5678"
-          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
+          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-base focus:border-blue-500 focus:outline-none"
         />
       </div>
 
@@ -141,7 +141,7 @@ export default function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="「まずは話だけ聞いてみたい」「料金の目安を知りたい」「予約機能をつけたい」など、お気軽にご記入ください。"
-          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
+          className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-base focus:border-blue-500 focus:outline-none"
         />
       </div>
 
@@ -155,4 +155,3 @@ export default function ContactForm() {
     </form>
   );
 }
-
