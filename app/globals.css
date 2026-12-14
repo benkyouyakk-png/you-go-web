@@ -24,3 +24,30 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@keyframes arrowFlow {
+  0% {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(6px);
+  }
+}
+
+.animate-arrow-1 {
+  animation: arrowFlow 1.5s infinite ease-in-out 0s;
+}
+
+.animate-arrow-2 {
+  animation: arrowFlow 1.5s infinite ease-in-out 0.3s;
+}
+
+.animate-arrow-3 {
+  animation: arrowFlow 1.5s infinite ease-in-out 0.6s;
+}

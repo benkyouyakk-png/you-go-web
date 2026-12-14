@@ -13,19 +13,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "You-Go Web制作（ユーゴー）｜地域のお店・個人事業主向けホームページ制作",
+  title: "You-Go Web制作（ユーゴー）｜地域のお店向けホームページ制作",
   description:
-    "千葉県松戸市で寝具店を経営する店主が作る、集客と予約につながるホームページ制作サービス。地域のお店に寄り添ったわかりやすいサイトをご提案します。",
+    "千葉県松戸市で寝具店を経営する店主が作る、地域のお店・個人事業主さま向けの集客と予約につながるホームページ制作。",
 };
 
-
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="ja">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased`}
+      >
+        {/* 各ページの中身がここに表示されます */}
+        <div className="flex-1">{children}</div>
+
+        {/* 全ページ共通のフッター */}
+        <footer className="border-t bg-white py-8 text-center text-sm text-slate-500">
+          © {new Date().getFullYear()} You-Go Web制作（ユーゴー）
+        </footer>
+      </body>
     </html>
   );
 }

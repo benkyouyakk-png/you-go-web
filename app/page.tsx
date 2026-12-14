@@ -22,7 +22,7 @@ export default function Home() {
         </div>
       </header>
 
-      {/* ファーストビュー（ブルー・レッド・グリーンがゆっくりフェード切り替え） */}
+      {/* ファーストビュー */}
       <section className="relative overflow-hidden bg-slate-900 py-24 text-center text-white sm:py-32">
         <HeroGradientBackground />
 
@@ -43,12 +43,19 @@ export default function Home() {
             地域のお店に寄り添ったわかりやすいホームページを制作します。
           </p>
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
-            <Link
-              href="/contact"
-              className="rounded-lg bg-blue-600 px-8 py-4 text-base font-bold text-white shadow-lg transition hover:bg-blue-500"
+            {/* ▼ ここが新しくなった「料金を見る →→→」ボタンです ▼ */}
+            <a
+              href="#price"
+              className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-8 py-4 text-base font-bold text-white shadow-lg transition hover:bg-blue-500"
             >
-              まずは無料で相談する →
-            </Link>
+              <span>料金を見る</span>
+              <span className="ml-2 inline-flex items-center -space-x-1">
+                <span className="inline-block animate-arrow-1">→</span>
+                <span className="inline-block animate-arrow-2">→</span>
+                <span className="inline-block animate-arrow-3">→</span>
+              </span>
+            </a>
+
             <a
               href="#works"
               className="rounded-lg border border-white/30 bg-white/10 px-8 py-4 text-base font-bold text-white backdrop-blur-sm transition hover:bg-white/20"
@@ -85,17 +92,26 @@ export default function Home() {
                 サイトを見る →
               </a>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-slate-50/50 p-6 shadow-sm transition hover:shadow-md">
-              <span className="inline-block rounded bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
-                サンプル
+                        <div className="rounded-xl border border-slate-200 bg-slate-50/50 p-6 shadow-sm transition hover:shadow-md">
+              <span className="inline-block rounded bg-blue-100 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
+                制作実績
               </span>
               <h3 className="mt-3 text-lg font-bold text-slate-900">
-                地域店舗向けデモサイト（順次追加予定）
+                寝具専門店「ふとんのやまもり」公式サイト
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                美容室・飲食店・お弁当屋など、業種に合わせた見やすいデザインをご提案します。
+                創業60年の地域密着型寝具専門店のホームページ。店舗案内・取り扱い商品・お問い合わせ機能を搭載。
               </p>
+              <a
+                href="https://yamamori.org"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-block text-sm font-semibold text-blue-600 hover:text-blue-700 hover:underline"
+              >
+                サイトを見る →
+              </a>
             </div>
+
           </div>
         </div>
       </section>
@@ -117,11 +133,6 @@ export default function Home() {
           </Link>
         </div>
       </section>
-
-      {/* フッター */}
-      <footer className="border-t bg-white py-8 text-center text-sm text-slate-500">
-        © {new Date().getFullYear()} You-Go Web制作（ユーゴー）
-      </footer>
     </main>
   );
 }

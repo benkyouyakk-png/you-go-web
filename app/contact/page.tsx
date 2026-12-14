@@ -119,11 +119,6 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
-
-      {/* フッター */}
-      <footer className="border-t bg-slate-50 py-8 text-center text-sm text-slate-500">
-        © {new Date().getFullYear()} You-Go Web制作（ユーゴー）
-      </footer>
     </main>
   );
 }
