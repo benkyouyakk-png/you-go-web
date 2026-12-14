@@ -107,6 +107,7 @@ export default function ContactPage() {
             </div>
 
             {/* Googleマップ埋め込み */}
+                        {/* Googleマップ埋め込み */}
             <div className="min-h-[280px] max-w-full overflow-hidden rounded-xl border bg-slate-100">
               <iframe
                 title="You-Go Web制作（千葉県松戸市六高台4-134-3）の地図"
@@ -116,6 +117,7 @@ export default function ContactPage() {
                 referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
+
           </div>
         </div>
       </section>
