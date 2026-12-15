@@ -13,9 +13,31 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "You-Go Web制作（ユーゴー）｜地域のお店向けホームページ制作",
+  metadataBase: new URL("https://you-go.cc"),
+  title: {
+    default: "You-Go Web制作（ユーゴー）｜千葉県松戸市の地域のお店向けホームページ制作",
+    template: "%s｜You-Go Web制作（ユーゴー）",
+  },
   description:
-    "千葉県松戸市で寝具店を経営する店主が作る、地域のお店・個人事業主さま向けの集客と予約につながるホームページ制作。",
+    "千葉県松戸市で寝具店を経営する店主が作る、地域のお店・個人事業主さま向けの集客と予約につながるホームページ制作。わかりやすい料金プランで丁寧にサポートします。",
+  openGraph: {
+    title: "You-Go Web制作（ユーゴー）｜地域のお店向けホームページ制作",
+    description:
+      "千葉県松戸市で寝具店を経営する店主が作る、地域のお店・個人事業主さま向けの集客と予約につながるホームページ制作。",
+    url: "https://you-go.cc",
+    siteName: "You-Go Web制作（ユーゴー）",
+    locale: "ja_JP",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "You-Go Web制作（ユーゴー）｜地域のお店向けホームページ制作",
+    description:
+      "千葉県松戸市で寝具店を経営する店主が作る、地域のお店・個人事業主さま向けの集客と予約につながるホームページ制作。",
+  },
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({

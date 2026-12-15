@@ -1,6 +1,13 @@
+"use client";
+
+import dynamic from "next/dynamic";
 import HeroGradientBackground from "@/components/HeroGradientBackground";
 import FlyingCrane from "@/components/FlyingCrane";
-import OrigamiCrane3D from "@/components/OrigamiCrane3D";
+
+// 3D折り鶴をブラウザ表示後に読み込む（初期表示の高速化）
+const OrigamiCrane3D = dynamic(() => import("@/components/OrigamiCrane3D"), {
+  ssr: false,
+});
 
 export default function HeroSection() {
   return (

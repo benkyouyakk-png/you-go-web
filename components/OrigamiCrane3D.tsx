@@ -98,8 +98,13 @@ function CraneMesh() {
     []
   );
 
-  useFrame(({ clock }) => {
-    const t = clock.getElapsedTime();
+    // useFrame の上あたりに追加
+  const timeRef = useRef(0);
+
+  // useFrame の中身を以下に差し替え
+  useFrame((_, delta) => {
+    timeRef.current += delta;
+    const t = timeRef.current;
     if (groupRef.current) {
       groupRef.current.rotation.y = Math.sin(t * 0.5) * 0.4 - 0.65;
       groupRef.current.rotation.z = Math.cos(t * 0.4) * 0.08 + 0.12;
@@ -108,6 +113,7 @@ function CraneMesh() {
     if (leftWingRef.current) leftWingRef.current.rotation.x = flap;
     if (rightWingRef.current) rightWingRef.current.rotation.x = -flap;
   });
+
 
   const renderPart = (
     geometry: THREE.BufferGeometry,
