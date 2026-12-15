@@ -107,14 +107,14 @@ export default function ContactPage() {
             </div>
 
             {/* Googleマップ埋め込み */}
-                        {/* Googleマップ埋め込み */}
             <div className="min-h-[280px] max-w-full overflow-hidden rounded-xl border bg-slate-100">
               <iframe
                 title="You-Go Web制作（千葉県松戸市六高台4-134-3）の地図"
-                src="https://google.com"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.165142705954!2d139.98956791127463!3d35.795878923552976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018824738abd863%3A0xbec36d1d3316f9af!2z44CSMjcwLTIyMDMg5Y2D6JGJ55yM5p2-5oi45biC5YWt6auY5Y-w77yU5LiB55uu77yR77yT77yU4oiS77yTIOOCsOODrOODvOOCueWFreWunw!5e0!3m2!1sja!2sjp!4v1797313877766!5m2!1sja!2sjp"
                 className="h-full min-h-[280px] w-full max-w-full border-0"
                 loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
               />
             </div>
 
