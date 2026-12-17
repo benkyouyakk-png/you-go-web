@@ -9,10 +9,21 @@ const OrigamiCrane3D = dynamic(() => import("@/components/OrigamiCrane3D"), {
   ssr: false,
 });
 
+// 3Dキャッチコピーもブラウザ表示後に読み込む
+const Hero3DTitle = dynamic(() => import("@/components/Hero3DTitle"), {
+  ssr: false,
+  loading: () => (
+    <h1 className="mb-6 text-3xl font-bold leading-snug tracking-tight text-white sm:text-5xl sm:leading-tight">
+      自らお店を経営する店主が作る、
+      <br className="hidden sm:inline" />
+      集客と予約につながるホームページ
+    </h1>
+  ),
+});
+
 export default function HeroSection() {
   return (
-        <section className="relative overflow-hidden bg-slate-900 pt-24 pb-32 text-center text-white sm:pt-32 sm:pb-36">
-
+    <section className="relative overflow-hidden bg-slate-900 pt-24 pb-32 text-center text-white sm:pt-32 sm:pb-36">
       <HeroGradientBackground />
       <FlyingCrane />
       <OrigamiCrane3D />
@@ -21,11 +32,10 @@ export default function HeroSection() {
         <p className="mb-5 inline-block rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-slate-100 backdrop-blur-sm sm:text-sm">
           地域のお店・個人事業主さま向けホームページ制作
         </p>
-        <h1 className="mb-6 text-3xl font-bold leading-snug tracking-tight text-white sm:text-5xl sm:leading-tight">
-          自らお店を経営する店主が作る、
-          <br className="hidden sm:inline" />
-          集客と予約につながるホームページ
-        </h1>
+
+        {/* ここがWebGPUの立体タイトルに置き換わります */}
+        <Hero3DTitle />
+
         <p className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
           千葉県松戸市で寝具店「べんきょう屋」を経営しながら、
           <br className="hidden sm:inline" />
